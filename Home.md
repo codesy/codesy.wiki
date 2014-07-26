@@ -1,4 +1,4 @@
-Welcome to the codesy wiki! Right now we're just planning our API.
+Welcome to the codesy wiki! Right now we're just planning our API. The format here is inspired by [wordnik's developer docs](http://developer.wordnik.com/docs.html#!/wordList/getWordListByPermalink_get_2).
 
 # bid
 ## `GET /bid`
