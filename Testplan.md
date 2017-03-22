@@ -1,7 +1,7 @@
 Testplan 
 
 1.0 Intro
-	Quality Assurance testing for codes.io 
+	Quality Assurance testing for codesy.io 
 
 2.0 Objectives and Tasks
 
