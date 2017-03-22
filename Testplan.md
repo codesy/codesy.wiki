@@ -1,6 +1,7 @@
 Testplan 
 
 1.0 Intro
+
 	Quality Assurance testing for codesy.io 
 
 2.0 Objectives and Tasks
@@ -12,9 +13,11 @@ Testplan
 	Installation and deployment 
 
 3.0 Scope
+
 	Testing ease of installation on multiple browser and operating systems and functioning of features. 
 
 4.0 Testing Strategy 
+
 	Monitoring Client experience from website - installation - sign up - information acquisition - bid 
 
 	4.1 Test Types 
@@ -32,6 +35,7 @@ Testplan
 	5.3 Change Requests 
 
 6.0 Tools 
+
 	Github 
 
 7.0 Approvals 
@@ -45,6 +49,7 @@ Testplan
 
 
 Initial Download
+
 Chrome: 
 1. codesy.io 
 2. sign in with github
