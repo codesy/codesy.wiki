@@ -41,16 +41,8 @@ Testplan
 7.0 Approvals 
 	
 
-
-
-
-
-
-
-
-
 >>4.1 Test Types 
->>-Setup Instructions (Client-side Tests)
+>>-Download Instructions
 
     Chrome: 
     1. codesy.io 
@@ -82,3 +74,4 @@ Testplan
     6. refresh codesy.io page 
     7. Browser Extension installed 
     8. Add Credit Card Information 
+
